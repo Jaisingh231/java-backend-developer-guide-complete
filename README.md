@@ -189,12 +189,14 @@ Feel free to open an Issue or submit a Pull Request.
 
 ---
 
-## ⭐ Support This Repository
+---
 
-If you find this repository helpful, please consider giving it a **Star ⭐** on GitHub.
+## 🚀 The Journey Doesn't End Here!
 
-Your support motivates continuous learning and improvement.
+Java Backend Development is not just about learning syntax — it's about understanding how things work, solving problems and building scalable applications.
 
-\<p align="center">
-&#x20; \<b>☕ LEARN JAVA | 💻 WRITE CODE | 🚀 BUILD YOUR FUTURE\</b>
-\</p>
+This repository is a continuous learning resource. Keep exploring, keep practicing and keep improving your backend development skills.
+
+**Happy Learning & Happy Coding! ☕**
+
+*Built with passion for Java and Backend Development.*
