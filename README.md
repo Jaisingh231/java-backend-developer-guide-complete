@@ -1,10 +1,14 @@
 # ☕ JAVA BACKEND DEVELOPER GUIDE
 
+
 ### 🚀 From Core Java to Spring Boot & Microservices
 
-\<p align="center">   \<img src="[https://img.shields.io/badge/Java-8%20%7C%2017-orange?style=for-the-badge&logo=openjdk](https://img.shields.io/badge/Java-8%20%7C%2017-orange?style=for-the-badge\&logo=openjdk)" />   \<img src="[https://img.shields.io/badge/Spring%20Boot-Backend-brightgreen?style=for-the-badge&logo=springboot](https://img.shields.io/badge/Spring%20Boot-Backend-brightgreen?style=for-the-badge\&logo=springboot)" />   \<img src="[https://img.shields.io/badge/Learning-Interview%20Focused-blue?style=for-the-badge](https://img.shields.io/badge/Learning-Interview%20Focused-blue?style=for-the-badge)" />   \<img src="[https://img.shields.io/badge/Level-Beginner%20to%20Advanced-purple?style=for-the-badge](https://img.shields.io/badge/Level-Beginner%20to%20Advanced-purple?style=for-the-badge)" /> \</p>
+![Java](https://img.shields.io/badge/Java-8%20%7C%2017-orange?style=for-the-badge&logo=openjdk)
+![Spring Boot](https://img.shields.io/badge/Spring_Boot-Backend-brightgreen?style=for-the-badge&logo=springboot)
+![Learning](https://img.shields.io/badge/Learning-Interview_Focused-blue?style=for-the-badge)
+![Level](https://img.shields.io/badge/Level-Beginner_to_Advanced-purple?style=for-the-badge)
 
-\<p align="center">   \<b>Learn. Code. Understand Internals. Crack Interviews. Build Real-World Applications.\</b> \</p>
+**Learn. Code. Understand Internals. Crack Interviews. Build Real-World Applications.**
 
 ---
 
